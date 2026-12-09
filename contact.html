@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">My<span>Portfolio</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Contact Me</h1>
+        <p>Have a question or want to connect? Use the details or form below.</p>
+    </section>
+
+    <main class="content">
+        <div class="contact-layout">
+            <div class="contact-details">
+                <h2 class="section-title">Get in Touch</h2>
+                <hr class="section-line">
+                <div class="info-box"><h3>Email</h3><p>thanushapulugundla@gmail.com</p></div>
+                <div class="info-box"><h3>Location</h3><p>India</p></div>
+                <div class="info-box"><h3>LinkedIn</h3><p>thanusha pulugundla</p></div>
+            </div>
+            <div class="contact-form">
+                <h2 class="section-title">Send a Message</h2>
+                <hr class="section-line">
+                <form action="mailto:thanushapulugundla@gmail.com" method="post" enctype="text/plain">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="Name" placeholder="Enter your name" required>
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message" placeholder="Write your message" required></textarea>
+                    <button type="submit" class="button">Send Message</button>
+                </form>
+                <p><small>Note: This basic HTML form opens the visitor's email application. It does not store messages on a website server.</small></p>
+            </div>
+        </div>
+    </main>
+
+    <footer><p>© 2026 Thanusha. All rights reserved.</p></footer>
+</body>
+</html>
